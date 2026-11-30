@@ -1,0 +1,20 @@
+# Python environments
+.venv/
+venv/
+
+# Anaconda metadata
+anaconda_projects/
+
+# Dataset files
+data/raw/*
+!data/raw/.gitkeep
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
