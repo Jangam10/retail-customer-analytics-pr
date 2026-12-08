@@ -9,6 +9,10 @@ anaconda_projects/
 data/raw/*
 !data/raw/.gitkeep
 
+# Processed Dataset
+data/processed/*
+!data/processed/.gitkeep
+
 # Python cache
 __pycache__/
 *.py[cod]
